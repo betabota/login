@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Langue initiale : français. Ajouter values-ar/strings.xml pour l'arabe (RTL déjà activé). -->
+<resources>
+    <string name="app_name">YA Coach</string>
+    <string name="about_title">À propos</string>
+    <string name="about_version">YA Coach — version %1$s</string>
+    <string name="about_author">Conçu et développé par Youssef Allouani.</string>
+    <string name="about_context">Projet de mémoire — Master Transformation digitale et technologies du sport (Maroc).</string>
+    <string name="about_tech">Détection de posture : MediaPipe Pose Landmarker (Google, Apache 2.0), traitement 100 % sur l’appareil.</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Accueil</string>
+    <string name="nav_library">Exercices</string>
+    <string name="nav_history">Historique</string>
+    <string name="nav_profile">Profil</string>
+    <string name="back">Retour</string>
+
+    <!-- Home -->
+    <string name="home_greeting">Salut %1$s 👋</string>
+    <string name="home_greeting_anonymous">Bienvenue 👋</string>
+    <string name="home_subtitle">Ton coach de mouvement, directement sur ton téléphone.</string>
+    <string name="home_quick_start">Analyser un squat</string>
+    <string name="home_quick_start_desc">Place ton téléphone de profil, à 2–3 m, tout le corps visible.</string>
+    <string name="home_create_profile">Crée ton profil pour adapter les seuils à ton niveau</string>
+    <string name="home_recent">Séances récentes</string>
+    <string name="home_no_session">Aucune séance pour l’instant. Lance ta première analyse !</string>
+    <string name="home_disclaimer">Prototype de recherche : les retours sont indicatifs et ne remplacent pas un coach qualifié. L’application ne prévient pas les blessures.</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Profil</string>
+    <string name="profile_name">Prénom</string>
+    <string name="profile_level">Niveau</string>
+    <string name="level_BEGINNER">Débutant</string>
+    <string name="level_INTERMEDIATE">Intermédiaire</string>
+    <string name="level_ADVANCED">Avancé</string>
+    <string name="profile_settings">Réglages de l’analyse</string>
+    <string name="profile_voice">Retour vocal (synthèse vocale)</string>
+    <string name="profile_gpu">Accélération GPU (expérimental)</string>
+    <string name="profile_full_model">Modèle précis (« full », plus lent)</string>
+    <string name="profile_save">Enregistrer</string>
+    <string name="profile_saved">Profil enregistré</string>
+    <string name="profile_delete_all">Supprimer toutes mes données</string>
+    <string name="profile_delete_confirm">Supprimer le profil et tout l’historique ? Cette action est irréversible.</string>
+    <string name="profile_privacy">Confidentialité : l’analyse est faite sur le téléphone, hors ligne. Aucune vidéo n’est enregistrée ni envoyée ; seuls les résultats chiffrés des séances sont stockés localement.</string>
+    <string name="delete">Supprimer</string>
+    <string name="cancel">Annuler</string>
+
+    <!-- Library -->
+    <string name="library_title">Bibliothèque d’exercices</string>
+    <string name="exercise_description">Description</string>
+    <string name="exercise_muscles">Muscles sollicités</string>
+    <string name="exercise_start_position">Position de départ</string>
+    <string name="exercise_cues">Consignes techniques</string>
+    <string name="exercise_errors">Erreurs détectées par l’application</string>
+    <string name="exercise_camera">Placement de la caméra</string>
+    <string name="exercise_start">Démarrer l’analyse</string>
+
+    <string name="ex_SQUAT">Squat au poids du corps</string>
+    <string name="ex_PUSH_UP">Pompes</string>
+    <string name="ex_LUNGE">Fentes avant</string>
+
+    <string name="squat_desc">Flexion simultanée des hanches et des genoux jusqu’à ce que les cuisses se rapprochent de l’horizontale, puis retour debout.</string>
+    <string name="squat_muscles">Quadriceps, grands fessiers, ischio-jambiers, adducteurs, gainage du tronc.</string>
+    <string name="squat_start">Debout, pieds à largeur d’épaules ou un peu plus, pointes légèrement ouvertes, bras devant toi.</string>
+    <string-array name="squat_cues">
+        <item>Descends en contrôlant le mouvement (environ 1 à 2 secondes).</item>
+        <item>Pousse les hanches vers l’arrière et garde le dos neutre.</item>
+        <item>Garde le buste à peu près parallèle à tes tibias.</item>
+        <item>Vise des cuisses proches de l’horizontale, selon ta mobilité.</item>
+        <item>Remonte en poussant dans tout le pied.</item>
+    </string-array>
+    <string-array name="squat_errors">
+        <item>Amplitude insuffisante (angle du genou au point bas).</item>
+        <item>Buste trop penché par rapport aux tibias.</item>
+        <item>Descente trop rapide / non contrôlée.</item>
+    </string-array>
+    <string name="squat_camera">De profil (90°), à hauteur des hanches, à 2–3 m. Tout le corps, des pieds à la tête, doit être visible.</string>
+
+    <string name="pushup_desc">Flexion-extension des coudes en appui sur les mains et les pointes de pieds, le corps restant gainé et aligné.</string>
+    <string name="pushup_muscles">Grands pectoraux, triceps, deltoïdes antérieurs, gainage abdominal.</string>
+    <string name="pushup_start">Mains au sol un peu plus larges que les épaules, bras tendus, corps aligné des épaules aux chevilles.</string>
+    <string-array name="pushup_cues">
+        <item>Garde la ligne épaules–hanches–chevilles.</item>
+        <item>Descends la poitrine près du sol (coudes vers 90° ou moins).</item>
+        <item>Contrôle la descente, puis pousse le sol.</item>
+        <item>Serre les abdominaux et les fessiers.</item>
+    </string-array>
+    <string-array name="pushup_errors">
+        <item>Amplitude insuffisante (angle du coude au point bas).</item>
+        <item>Hanches qui s’affaissent.</item>
+        <item>Hanches trop hautes (corps en « V »).</item>
+        <item>Descente trop rapide.</item>
+    </string-array>
+    <string name="pushup_camera">De profil, téléphone posé au sol à 1,5–2 m, le corps entier dans le cadre (mode paysage conseillé).</string>
+
+    <string name="lunge_desc">Grand pas vers l’avant puis flexion des deux genoux jusqu’à ce que le genou arrière se rapproche du sol, puis retour.</string>
+    <string name="lunge_muscles">Quadriceps, grands fessiers, ischio-jambiers, stabilisateurs de la hanche et du tronc.</string>
+    <string name="lunge_start">Debout, pieds à largeur de hanches, buste droit, mains sur les hanches.</string>
+    <string-array name="lunge_cues">
+        <item>Fais un pas assez grand pour que le genou avant reste au-dessus du pied.</item>
+        <item>Descends verticalement, le buste droit et stable.</item>
+        <item>Vise un genou avant proche de 90°.</item>
+        <item>Contrôle la descente, puis repousse avec la jambe avant.</item>
+    </string-array>
+    <string-array name="lunge_errors">
+        <item>Amplitude insuffisante (angle du genou avant).</item>
+        <item>Buste trop penché vers l’avant.</item>
+        <item>Tronc instable pendant la répétition.</item>
+        <item>Descente trop rapide.</item>
+    </string-array>
+    <string name="lunge_camera">De profil, à hauteur des hanches, à 2–3 m, les deux jambes visibles.</string>
+
+    <!-- Session -->
+    <string name="session_permission_title">Accès à la caméra</string>
+    <string name="session_permission_text">La caméra est nécessaire pour détecter ta posture. Les images sont analysées sur le téléphone et ne sont jamais enregistrées.</string>
+    <string name="session_permission_grant">Autoriser la caméra</string>
+    <string name="session_get_ready">Mets-toi en position… %1$d</string>
+    <string name="session_reps">Répétitions</string>
+    <string name="session_partial">Partielles : %1$d</string>
+    <string name="session_finish">Terminer</string>
+    <string name="session_switch_camera">Changer de caméra</string>
+    <string name="session_voice">Retour vocal</string>
+    <string name="session_confidence">Confiance %1$d %%</string>
+    <string name="session_perf">%1$.0f img/s · latence %2$.0f ms · %3$s</string>
+    <string name="session_error">Erreur de détection : %1$s</string>
+    <string name="session_problem">Problème</string>
+    <string name="phase_IDLE">En attente de la position de départ</string>
+    <string name="phase_TOP">Position haute</string>
+    <string name="phase_DESCENT">Descente</string>
+    <string name="phase_ASCENT">Remontée</string>
+    <string name="metric_KNEE_ANGLE">Genou</string>
+    <string name="metric_HIP_ANGLE">Hanche</string>
+    <string name="metric_TRUNK_LEAN">Buste</string>
+    <string name="metric_TIBIA_LEAN">Tibia</string>
+    <string name="metric_THIGH_FROM_HORIZONTAL">Cuisse/horiz.</string>
+    <string name="metric_ELBOW_ANGLE">Coude</string>
+    <string name="metric_BODY_LINE_ANGLE">Alignement</string>
+    <string name="metric_HIP_LINE_OFFSET">Décalage hanches</string>
+    <string name="metric_FRONT_KNEE_ANGLE">Genou avant</string>
+    <string name="metric_BACK_KNEE_ANGLE">Genou arrière</string>
+
+    <!-- Feedback: problem / instruction -->
+    <string name="fb_NO_PERSON_problem">Personne détectée : aucune</string>
+    <string name="fb_NO_PERSON">Place-toi dans le champ de la caméra.</string>
+    <string name="fb_STEP_BACK_problem">Corps hors du cadre</string>
+    <string name="fb_STEP_BACK">Recule légèrement pour que tout ton corps soit visible.</string>
+    <string name="fb_COME_CLOSER_problem">Corps trop petit dans l’image</string>
+    <string name="fb_COME_CLOSER">Rapproche-toi un peu de la caméra.</string>
+    <string name="fb_SHOW_JOINTS_problem">Articulations masquées</string>
+    <string name="fb_SHOW_JOINTS">Tourne-toi de profil et dégage tes genoux et chevilles.</string>
+    <string name="fb_LOW_CONFIDENCE_problem">Détection peu fiable</string>
+    <string name="fb_LOW_CONFIDENCE">Améliore l’éclairage ou porte des vêtements contrastés.</string>
+    <string name="fb_SQUAT_DEPTH_problem">Amplitude insuffisante</string>
+    <string name="fb_SQUAT_DEPTH">Descends un peu plus bas.</string>
+    <string name="fb_SQUAT_TRUNK_LEAN_problem">Buste trop penché</string>
+    <string name="fb_SQUAT_TRUNK_LEAN">Redresse la poitrine, garde le buste parallèle aux tibias.</string>
+    <string name="fb_FAST_DESCENT_problem">Descente trop rapide</string>
+    <string name="fb_FAST_DESCENT">Ralentis la descente.</string>
+    <string name="fb_PUSHUP_DEPTH_problem">Amplitude insuffisante</string>
+    <string name="fb_PUSHUP_DEPTH">Descends la poitrine plus près du sol.</string>
+    <string name="fb_PUSHUP_HIPS_SAG_problem">Hanches affaissées</string>
+    <string name="fb_PUSHUP_HIPS_SAG">Serre les abdos, remonte les hanches.</string>
+    <string name="fb_PUSHUP_HIPS_HIGH_problem">Hanches trop hautes</string>
+    <string name="fb_PUSHUP_HIPS_HIGH">Abaisse les hanches, aligne ton corps.</string>
+    <string name="fb_LUNGE_DEPTH_problem">Amplitude insuffisante</string>
+    <string name="fb_LUNGE_DEPTH">Descends davantage, genou avant vers 90°.</string>
+    <string name="fb_LUNGE_TRUNK_LEAN_problem">Buste penché vers l’avant</string>
+    <string name="fb_LUNGE_TRUNK_LEAN">Garde le buste droit.</string>
+    <string name="fb_LUNGE_TRUNK_UNSTABLE_problem">Tronc instable</string>
+    <string name="fb_LUNGE_TRUNK_UNSTABLE">Garde le tronc plus stable.</string>
+    <string name="fb_GOOD_REP_problem">Aucune erreur détectée</string>
+    <string name="fb_GOOD_REP">Bonne répétition !</string>
+
+    <!-- Summary -->
+    <string name="summary_title">Résumé de séance</string>
+    <string name="summary_objective">Mesures objectives</string>
+    <string name="summary_heuristic">Indicateurs heuristiques (expérimentaux)</string>
+    <string name="summary_heuristic_note">Score non validé scientifiquement : % de répétitions sans erreur détectée par les règles de l’application.</string>
+    <string name="summary_reps">Répétitions détectées</string>
+    <string name="summary_partial">Mouvements partiels (non comptés)</string>
+    <string name="summary_duration">Durée</string>
+    <string name="summary_corrections">Corrections émises</string>
+    <string name="summary_avg_depth">Angle moyen au point bas</string>
+    <string name="summary_best_depth">Meilleur angle au point bas</string>
+    <string name="summary_avg_descent">Durée moyenne de descente</string>
+    <string name="summary_avg_rep">Durée moyenne d’une répétition</string>
+    <string name="summary_score">Score technique</string>
+    <string name="summary_errors">Principales erreurs observées</string>
+    <string name="summary_no_errors">Aucune erreur détectée par les règles.</string>
+    <string name="summary_comparison">Par rapport à la séance précédente</string>
+    <string name="summary_no_previous">Première séance pour cet exercice.</string>
+    <string name="summary_perf">Performance technique</string>
+    <string name="summary_latency">Latence moyenne capture → analyse</string>
+    <string name="summary_fps">Fréquence d’analyse</string>
+    <string name="summary_confidence">Confiance moyenne de détection</string>
+    <string name="summary_reps_table">Détail par répétition</string>
+    <string name="summary_export">Exporter (CSV)</string>
+    <string name="summary_done">Terminé</string>
+    <string name="summary_rep_row">#%1$d · %2$.0f° · descente %3$d ms</string>
+
+    <!-- History -->
+    <string name="history_title">Historique</string>
+    <string name="history_all">Tous</string>
+    <string name="history_empty">Aucune séance enregistrée.</string>
+    <string name="history_chart_reps">Répétitions par séance</string>
+    <string name="history_chart_depth">Angle moyen au point bas (plus bas = plus profond)</string>
+    <string name="history_delete_one">Supprimer cette séance ?</string>
+    <string name="history_reps_short">%1$d rép.</string>
+    <string name="unit_deg">%1$.0f°</string>
+    <string name="unit_ms">%1$d ms</string>
+    <string name="not_available">—</string>
+</resources>
